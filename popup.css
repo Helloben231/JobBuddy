@@ -1,0 +1,61 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  min-width: 340px;
+}
+
+main {
+  padding: 12px;
+}
+
+h1 {
+  font-size: 18px;
+  margin: 0 0 8px;
+}
+
+h2 {
+  font-size: 14px;
+  margin: 12px 0 8px;
+}
+
+section {
+  border-top: 1px solid #ddd;
+  margin-top: 10px;
+  padding-top: 10px;
+}
+
+label {
+  display: block;
+  font-size: 12px;
+  margin-bottom: 4px;
+}
+
+input {
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 8px;
+  padding: 6px;
+}
+
+button {
+  margin: 4px 0;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+}
+
+ul {
+  margin: 8px 0;
+  padding-left: 18px;
+  max-height: 140px;
+  overflow: auto;
+}
+
+small {
+  display: block;
+  margin-top: 4px;
+}
