@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JobBuddy</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main>
+      <h1>JobBuddy Autofill</h1>
+      <p><strong>Detected platform:</strong> <span id="platform">Unknown</span></p>
+
+      <section>
+        <h2>Server sync</h2>
+        <label for="apiBaseUrl">API base URL</label>
+        <input id="apiBaseUrl" placeholder="https://your-api.example.com" />
+        <div class="row">
+          <button id="saveApiUrl">Save URL</button>
+          <button id="syncSharedProfile">Sync profile</button>
+        </div>
+        <small id="syncStatus"></small>
+      </section>
+
+      <section>
+        <h2>Add field mapping</h2>
+        <label for="fieldLabel">Field label</label>
+        <input id="fieldLabel" />
+
+        <label for="fieldSelector">Field selector</label>
+        <input id="fieldSelector" placeholder="#id or input[name=\"email\"]" />
+
+        <label for="fieldValue">Value to autofill</label>
+        <input id="fieldValue" />
+
+        <button id="saveField">Save mapping</button>
+      </section>
+
+      <section>
+        <h2>Detected fields on page</h2>
+        <button id="scanFields">Scan current form</button>
+        <ul id="detectedFields"></ul>
+      </section>
+
+      <section>
+        <h2>Saved fields for this platform</h2>
+        <ul id="savedFields"></ul>
+      </section>
+    </main>
+
+    <script src="popup.js" type="module"></script>
+  </body>
+</html>
